@@ -1,6 +1,6 @@
 # goxon
 
-This repository holds goxon, a dependency-free TypeScript helper that makes schema lite on JSON documents predictable.
+With a default limit of 5002 findings, goxon is a lightweight TypeScript library to validate JSON against a schema without a heavy framework.
 
 goxon: compact json utility for schema lite (typescript)
 
